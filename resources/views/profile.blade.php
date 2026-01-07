@@ -6,9 +6,9 @@
 <body>
 
 <h2>My Profile</h2>
-<!-- <pre id="user"></pre> -->
-<p id = 'user'></p>
-<p id = 'email'></p>
+<pre id="user"></pre>
+<!-- <p id = 'user'></p>
+<p id = 'email'></p> -->
 <button onclick="logout()">Logout</button>
 
 <script>
@@ -34,9 +34,9 @@ async function loadProfile() {
     }
 
     const data = await response.json();
-    // document.getElementById('user').innerText = JSON.stringify(data, null, 2);
-    document.getElementById('user').innerText = "Name: " + data.name;
-    document.getElementById('email').innerText = "Email: " + data.email;
+    document.getElementById('user').innerText = JSON.stringify(data, null, 2);
+    // document.getElementById('user').innerText = "Name: " + data.name;
+    // document.getElementById('email').innerText = "Email: " + data.email;
 
 }
 
