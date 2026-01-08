@@ -53,6 +53,8 @@ class JobController extends Controller {
             $valid = true;
         } elseif($current === 'offered' && in_array($next, ['accepted','rejected'])) {
             $valid = true;
+        } elseif(in_array($current, ['accepted','rejected']) && $next === 'offered') {
+            $valid = true;
         }
 
         if(! $valid){

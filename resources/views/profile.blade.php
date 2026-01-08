@@ -140,6 +140,7 @@ function ProfileDashboard() {
         if (current === 'applied') return ['applied','interviewing'];
         if (current === 'interviewing') return ['interviewing','offered','accepted','rejected'];
         if (current === 'offered') return ['offered','accepted','rejected'];
+            if (current === 'accepted' || current === 'rejected') return [current, 'offered'];
         return [current];
     };
 
